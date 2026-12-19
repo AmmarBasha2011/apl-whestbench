@@ -1,0 +1,20 @@
+{
+  "name": "whestbench",
+  "package": "whestbench",
+  "version": "1.0.0",
+  "title": "مكتبة whestbench للغة APL",
+  "description": "مكتبة whestbench للغة APL. كلمات عربية للغة APL تلف حزمة whestbench.",
+  "entry": "whestbench_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "whestbench"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "whestbench"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-whestbench"
+}
